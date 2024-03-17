@@ -1,6 +1,6 @@
-Welkom in de Wiki van de leertaak: "_the-web-is-for-everyone-interactive-functionality_".
-
 # Inleiding
+
+Welkom in de Wiki van de leertaak: "_the-web-is-for-everyone-interactive-functionality_".
 
 In deze leertaak ga ik aan de slag voor: "De Hallen". <br>
 De design challenge voor dit project is [hier](https://github.com/fdnd-agency/de-hallen) te vinden.
@@ -26,14 +26,13 @@ De design challenge voor dit project is [hier](https://github.com/fdnd-agency/de
 
 Deze opdracht is done als:
 
-- [X] Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API <br><br>
-- [X] Je website is online gepubliceerd <br><br>
-- [X] Je hebt je proces bijgehouden in de Wiki <br><br>
-- [X] Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet <br> om te inventariseren wat er moet gebeuren <br><br>
-- [X] Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet <br> die ervoor zorgen dat je precies weet wat je moet bouwen <br><br>
-- [X] Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en <br> technieken hebt ingezet om het ontwerp te realiseren <br><br>
-<br>
+-[ ] Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express, EJS en een REST API en HTML, CSS en misschien client-side JS
+-[ ] Jouw gebruikers kunnen iets achterlaten of toevoegen op jouw website (user generated content)
+-[ ] Je website is online gepubliceerd
+-[ ] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
+-[ ] Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki
+-[ ] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast 
 
-
+<br><br>
 *Copyright © 2024. Tygo Wolven. All Rights Reserved.*
 
