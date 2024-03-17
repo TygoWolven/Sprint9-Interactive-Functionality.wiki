@@ -1,1 +1,39 @@
 Welkom in de Wiki van de leertaak: "_the-web-is-for-everyone-interactive-functionality_".
+
+# Inleiding
+
+In deze leertaak ga ik aan de slag voor: "De Hallen". <br>
+De design challenge voor dit project is [hier](https://github.com/fdnd-agency/de-hallen) te vinden.
+
+# Inhoudsopgave
+
+- [**Week 1**](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-1)
+     - [Analyseren](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-1#analyseren)
+     - [Ontwerpen](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-1#ontwerpen)
+     - [Bouwen](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-1#bouwen)
+     - [Testen](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-1#testen)
+
+- [**Week 2**](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-2)
+     - [Analyseren](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-2#analyseren)
+     - [Ontwerpen](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-2#ontwerpen)
+     - [Bouwen](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-2#bouwen)
+     - [Testen](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-2#testen)
+     - [Integreren](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-2#integreren)
+     - [Sprint Review](https://github.com/TygoWolven/Sprint8-Server-Side-Website/wiki/Week-2#sprint-review)
+
+
+# Definitions of Done
+
+Deze opdracht is done als:
+
+- [X] Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API <br><br>
+- [X] Je website is online gepubliceerd <br><br>
+- [X] Je hebt je proces bijgehouden in de Wiki <br><br>
+- [X] Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet <br> om te inventariseren wat er moet gebeuren <br><br>
+- [X] Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet <br> die ervoor zorgen dat je precies weet wat je moet bouwen <br><br>
+- [X] Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en <br> technieken hebt ingezet om het ontwerp te realiseren <br><br>
+<br>
+
+
+*Copyright © 2024. Tygo Wolven. All Rights Reserved.*
+
