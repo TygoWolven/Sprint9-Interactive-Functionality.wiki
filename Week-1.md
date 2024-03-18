@@ -11,8 +11,13 @@ De lange beschrijving zal worden afgekapt op de overzichtspagina na een bepaald 
 
 ### Ontwerpschets
 
-### Wireflow
-<img width="600" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/2aa626f0-997c-4566-bbc4-e9e6b2cd61d5">
+### Wireflows 
+Voor dit project ga ik meerdere Wireflows maken. 
+
+#### Initiatief Aanmelden
+<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/2aa626f0-997c-4566-bbc4-e9e6b2cd61d5">
+
+#### Initiatief Formulier
 
 ### UML Diagram
 
