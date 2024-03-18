@@ -12,7 +12,7 @@ De lange beschrijving zal worden afgekapt op de overzichtspagina na een bepaald 
 ### Ontwerpschets
 
 ### Wireflow
-<img width="600" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/77b7dc41-be1b-4d5f-a93f-00f3c2515379">
+<img width="600" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/2aa626f0-997c-4566-bbc4-e9e6b2cd61d5">
 
 ### UML Diagram
 
