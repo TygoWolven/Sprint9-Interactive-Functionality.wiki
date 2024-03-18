@@ -1,5 +1,5 @@
 # Analyseren
-### User Story:
+### User Story
 Als buurtbewoner van Amsterdam West wil ik mijzelf kunnen aanmelden bij een initiatief. Ook <br>
 zou ik zelf een initiatief willen aanmaken, om zo te laten weten dat ik een dienst nodig heb.
  
@@ -18,5 +18,8 @@ zou ik zelf een initiatief willen aanmaken, om zo te laten weten dat ik een dien
 ### Lighthouse Test
 
 # Integreren
+
+### Live Cyclic
+Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. Hierop maak ik gratis een server aan waar ik mijn website op kan runnen. De link van de website is te vinden op de [overzichtspagina](https://github.com/TygoWolven/Sprint9-Interactive-Functionality) van deze repository.
 
 # Code-Review
