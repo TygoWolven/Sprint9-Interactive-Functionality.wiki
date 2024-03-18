@@ -7,6 +7,9 @@ zou ik zelf een initiatief willen aanmaken, om zo te laten weten dat ik een dien
 
  
 # Ontwerpen
+### Ontwerpideeën
+De lange beschrijving zal worden afgekapt op de overzichtspagina na een bepaald aantal 'characters'. Op de detailpagina zal deze wel volledig zichtbaar zijn. Dit lijkt mij te realiseren met Javascript.
+
 ### Ontwerpschets
 
 ### Wireflow
