@@ -20,6 +20,7 @@ Voor dit project ga ik meerdere Wireflows maken.
 #### Initiatief Formulier
 
 ### UML Diagram
+<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/5f2f202c-7dfa-4662-8fe1-47448bc1b36d">
 
 # Bouwen
 
