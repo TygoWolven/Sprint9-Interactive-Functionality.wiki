@@ -5,7 +5,6 @@ Als stichting of bewoner van Amsterdam West wil ik een initiatief kunnen plaatse
 > Als buurtbewoner van Amsterdam West wil ik mijzelf kunnen aanmelden bij een initiatief. Ook <br>
 zou ik zelf een initiatief willen aanmaken, om zo te laten weten dat ik een dienst nodig heb.
 
- 
 # Ontwerpen
 ### Ontwerpideeën
 De lange beschrijving zal worden afgekapt op de overzichtspagina na een bepaald aantal 'characters'. Op de detailpagina zal deze wel volledig zichtbaar zijn. Dit lijkt mij te realiseren met Javascript.
@@ -13,6 +12,7 @@ De lange beschrijving zal worden afgekapt op de overzichtspagina na een bepaald 
 ### Ontwerpschets
 
 ### Wireflow
+<img width="600" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/77b7dc41-be1b-4d5f-a93f-00f3c2515379">
 
 ### UML Diagram
 
