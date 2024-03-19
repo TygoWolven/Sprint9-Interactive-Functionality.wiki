@@ -17,15 +17,15 @@ Hier beginnen we met een Wireflow voor het aanmelden van een initiatief. Je begi
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/2aa626f0-997c-4566-bbc4-e9e6b2cd61d5">
 
 ### Wireflow Initiatief Formulier
-Binnen het aanmelden van een initiatief moet je een formulier invullen. Deze heb ik in de volgende Wireflow uitgewerkt. Het formulier heb ik opgebouwd in stappen, elke stap heeft zijn eigen naam en is gericht op een bepaald deel van het formulier. Stap 1 gaat om de gegevens van de gebruiker. Stap 2 gaat om het soort initiatief, en Stap 3 gaat om de beschrijving van het initiatief.
+Binnen het aanmelden van een initiatief moet je een formulier invullen. Deze heb ik in de volgende Wireflow uitgewerkt. Het formulier heb ik opgebouwd in stappen, elke stap heeft zijn eigen naam en is gericht op een bepaald deel van het formulier. Stap 1 gaat om de gegevens van de gebruiker. Stap 2 gaat om het soort initiatief, en Stap 3 gaat om de beschrijving van het initiatief. Sommige vragen zullen "required" zijn voor het invullen van dit formulier, maar sommige vragen kunnen ook leeg gelaten worden.
 
 <img src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/40c9f1f1-9a3f-4f88-bcf3-1880909bc7f2">
 
-Bij Stap 4 kun je categorieën toevoegen aan je initiatief, zodat deze makkelijker gevonden kan worden. Bij Stap 5 krijg je een overzicht om te kijken of je tevreden bent met alles dat je hebt ingevuld. Akkoord? Dan kun je het initiatief insturen. Zodra je het initiatief hebt ingestuurd kom je op een pagina waarin wordt verteld dat het geslaagd is, en krijg je de optie om je ingestuurde initiatief te bekijken!
+Bij Stap 4 kun je categorieën toevoegen aan je initiatief, zodat je initiatief makkelijker gevonden kan worden. Bij Stap 5 krijg je een overzicht om te kijken of je tevreden bent met alles dat je hebt ingevuld. Akkoord? Dan kun je het initiatief insturen. Zodra je het initiatief hebt ingestuurd kom je op een pagina waarin wordt verteld dat het geslaagd is, en krijg je de optie om je ingestuurde initiatief te bekijken!
 
 <img src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/a4651b47-6021-454d-9018-8a813a670400">
 
-Bij elke stap is ook een voortgangsbalkje te zien, zodat je weet hoe ver je bent binnen het invullen van je initiatief. Daarbij is ook de mogelijkheid naar de volgende stap te gaan, of een stap terug.
+Bij elke stap is ook een voortgangsbalkje te zien, zodat je weet hoe ver je bent binnen het aanmelden van je initiatief. Daarbij is ook de mogelijkheid naar de volgende stap te gaan, of een stap terug.
 
 ### UML Diagram
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/5f2f202c-7dfa-4662-8fe1-47448bc1b36d">
