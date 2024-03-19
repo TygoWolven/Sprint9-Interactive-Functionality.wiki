@@ -11,15 +11,12 @@ De lange beschrijving zal worden afgekapt op de overzichtspagina na een bepaald 
 
 ### Ontwerpschets
 
-### Wireflows 
-Voor dit project ga ik meerdere Wireflows maken. 
-
-#### Initiatief Aanmelden
+### Wireflow Initiatief Aanmelden
 Hier beginnen we met een Wireflow voor het aanmelden van een initiatief. Je begint op de pagina waar je kan klikken op "initiatief aanmelden". Zodra je op deze knop hebt geklikt kom je in een formulier terecht die je moet invullen. Na alles correct ingevuld te hebben kun je deze vervolgens versturen, je ziet dan een melding dat het geslaagd is!
 
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/2aa626f0-997c-4566-bbc4-e9e6b2cd61d5">
 
-#### Initiatief Formulier
+### Wireflow Initiatief Formulier
 Binnen het aanmelden van een initiatief moet je een formulier invullen. Deze heb ik in de volgende Wireflow uitgewerkt. Het formulier heb ik opgebouwd in stappen, elke stap heeft zijn eigen naam en is gericht op een bepaald deel van het formulier. Stap 1 gaat om de gegevens van de gebruiker. Stap 2 gaat om het soort initiatief, en Stap 3 gaat om de beschrijving van het initiatief.
 
 <img src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/40c9f1f1-9a3f-4f88-bcf3-1880909bc7f2">
@@ -27,6 +24,8 @@ Binnen het aanmelden van een initiatief moet je een formulier invullen. Deze heb
 Bij Stap 4 kun je categorieën toevoegen aan je initiatief, zodat deze makkelijker gevonden kan worden. Bij Stap 5 krijg je een overzicht om te kijken of je tevreden bent met alles dat je hebt ingevuld. Akkoord? Dan kun je het initiatief insturen. Zodra je het initiatief hebt ingestuurd kom je op een pagina waarin wordt verteld dat het geslaagd is, en krijg je de optie om je ingestuurde initiatief te bekijken!
 
 <img src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/a4651b47-6021-454d-9018-8a813a670400">
+
+Bij elke stap is ook een voortgangsbalkje te zien, zodat je weet hoe ver je bent binnen het invullen van je initiatief. Daarbij is ook de mogelijkheid naar de volgende stap te gaan, of een stap terug.
 
 ### UML Diagram
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/5f2f202c-7dfa-4662-8fe1-47448bc1b36d">
