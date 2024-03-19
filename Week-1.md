@@ -15,6 +15,8 @@ De lange beschrijving zal worden afgekapt op de overzichtspagina na een bepaald 
 Voor dit project ga ik meerdere Wireflows maken. 
 
 #### Initiatief Aanmelden
+Hier beginnen we met een Wireflow voor het aanmelden van een initiatief. Je begint op de pagina waar je kan klikken op "initiatief aanmelden". Zodra je op deze knop hebt geklikt kom je in een formulier terecht die je moet invullen. Na alles correct ingevuld te hebben kun je deze vervolgens versturen, je ziet dan een melding dat het geslaagd is!
+
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/2aa626f0-997c-4566-bbc4-e9e6b2cd61d5">
 
 #### Initiatief Formulier
