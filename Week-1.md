@@ -18,9 +18,9 @@ Voor dit project ga ik meerdere Wireflows maken.
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/2aa626f0-997c-4566-bbc4-e9e6b2cd61d5">
 
 #### Initiatief Formulier
-<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/40c9f1f1-9a3f-4f88-bcf3-1880909bc7f2">
+<img width="700" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/40c9f1f1-9a3f-4f88-bcf3-1880909bc7f2">
 
-<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/a4651b47-6021-454d-9018-8a813a670400">
+<img width="700" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/a4651b47-6021-454d-9018-8a813a670400">
 
 
 ### UML Diagram
