@@ -28,7 +28,7 @@ Bij Stap 4 kun je categorieën toevoegen aan je initiatief, zodat je initiatief 
 Bij elke stap is ook een voortgangsbalkje te zien, zodat je weet hoe ver je bent binnen het aanmelden van je initiatief. Daarbij is ook de mogelijkheid naar de volgende stap te gaan, of een stap terug.
 
 ### UML Diagram
-In dit Diagram is de structuur van mijn pagina te zien.
+In dit Diagram is de structuur van mijn website te zien. Zo zie je elke pagina die ik wil aanmaken, en of er dynamische content in gebruikt gaat worden of niet.
 
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/5f2f202c-7dfa-4662-8fe1-47448bc1b36d">
 
