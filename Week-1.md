@@ -39,6 +39,10 @@ In dit Diagram is de structuur van mijn website te zien. Zo zie je elke pagina d
 
 # Testen
 ### Browser Test 
+Voor deze test ga ik kijken of mijn website correct functioneert op meerdere browsers. 
+- Chrome [✅]
+- Firefox [❌] (Nog niet getest)
+- Opera [❌] (Nog niet getest)
 
 ### Lighthouse Test
 
