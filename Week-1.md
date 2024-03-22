@@ -47,3 +47,6 @@ In dit Diagram is de structuur van mijn website te zien. Zo zie je elke pagina d
 Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. Hierop maak ik gratis een server aan waar ik mijn website op kan runnen. De link van de website is te vinden op de [overzichtspagina](https://github.com/TygoWolven/Sprint9-Interactive-Functionality) van deze repository.
 
 # Code-Review
+
+### Feedback van Suus
+De EJS van het formulier ziet er netjes uit. Het lijkt erop alsof je hier veel tijd aan hebt besteedt. Verder heb je nog niet veel kunnen bouwen waardoor er een aantal dingen nog missen, denk hierbij aan de 'POST' action.
