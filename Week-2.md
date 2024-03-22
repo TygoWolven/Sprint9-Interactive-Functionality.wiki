@@ -7,4 +7,5 @@ Voor deze test ga ik kijken of mijn website correct functioneert op meerdere bro
 - Chrome [✅]
 - Firefox [❌] (Nog niet getest)
 - Opera [❌] (Nog niet getest)
+
 # Integreren
