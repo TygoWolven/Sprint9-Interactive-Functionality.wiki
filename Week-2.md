@@ -14,9 +14,11 @@ In deze test gaan we een aantal HTML en CSS attributen testen. Dit doen wij in v
 Uit deze test gaan we 5 opvallende resultaten documenteren, om deze vervolgens te presenteren aan de klas.
 
 **HTML:**
+
 <img width="600" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/a42af0c0-8de3-4bd4-b3b0-ac91e08c2fd9">
 
 **CSS:**
+
 <img width="600" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/ae7545ce-3ca8-4f3e-a87c-5b5c9f0425e3">
 
 # Integreren
