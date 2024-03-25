@@ -19,11 +19,6 @@ In HTML kun je de *type="file"* attribute gebruiken binnen een *input field*. Di
   
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/a42af0c0-8de3-4bd4-b3b0-ac91e08c2fd9">
 
-**"onClick"** <br>
-In HTML kun je de *type="file"* attribute gebruiken binnen een *input field*. Dit zorgt ervoor dat je een bestand kunt selecteren vanuit je apparaat. Uit de test komt dat dit vooral op mobiele apparaten niet erg goed ondersteund wordt door de meeste browsers. 
-
-<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/317f6b46-7ff2-4a64-b946-c38303a82ee2">
-
 #### CSS:
 **has()** <br>
 Met het *has()* attribuut kun je binnen CSS specifieker elementen selecteren. Hierdoor heb je minder classes en id's nodig. We merken dat deze selector op mobiele apparaten bij de wat minder bekende browsers niet werkt.
