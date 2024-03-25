@@ -13,13 +13,21 @@ In deze test gaan we een aantal HTML en CSS attributen testen. Dit doen wij in v
 
 Uit deze test gaan we 5 opvallende resultaten documenteren, om deze vervolgens te presenteren aan de klas.
 
-**HTML:**<br>
+#### HTML:
+**type="file"** <br>
 In HTML kun je de *type="file"* attribute gebruiken binnen een *input field*. Dit zorgt ervoor dat je een bestand kunt selecteren vanuit je apparaat. Uit de test komt dat dit vooral op mobiele apparaten niet erg goed ondersteund wordt door de meeste browsers. 
   
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/a42af0c0-8de3-4bd4-b3b0-ac91e08c2fd9">
 
-**CSS:**<br>
+#### CSS:
+**has()** <br>
+Met het *has()* attribuut kun je binnen CSS specifieker elementen selecteren. Hierdoor heb je minder classes en id's nodig. We merken dat deze selector op mobiele apparaten bij de wat minder bekende browsers niet werkt.
 
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/ae7545ce-3ca8-4f3e-a87c-5b5c9f0425e3">
+
+**CSS Nesting** <br>
+*CSS Nesting* is een manier om je CSS te structureren. Dit zorgt dus voor een beter overzicht, maar ook kun je specifieker elementen selecteren door deze te nesten binnen een element. Deze manier van structureren wordt nog niet erg goed ondersteund op verschillende mobiele browsers.
+
+<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/18d1a3d1-2f0d-43c5-a869-6fa77c119602">
 
 # Integreren
