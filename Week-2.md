@@ -8,4 +8,18 @@ Voor deze test ga ik kijken of mijn website correct functioneert op meerdere bro
 - Firefox [❌] (Nog niet getest)
 - Opera [❌] (Nog niet getest)
 
+### Can I Use? test
+In deze test gaan we een aantal HTML en CSS attributen testen. Dit doen wij in verschillende soorten en versies van browsers. Wij gebruiken hiervoor ook de website [Can I Use](https://caniuse.com/). Op deze website voer je je attribuut in, en dan krijg je automatisch de resultaten van de functionaliteit in elke browser.
+
+Uit deze test gaan we 5 opvallende resultaten documenteren, om deze vervolgens te presenteren aan de klas.
+
+**HTML:**
+-
+-
+-
+
+**CSS:**
+-
+-
+
 # Integreren
