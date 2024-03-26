@@ -30,4 +30,16 @@ Met het *has()* attribuut kun je binnen CSS specifieker elementen selecteren. Hi
 
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/18d1a3d1-2f0d-43c5-a869-6fa77c119602">
 
+**display: grid;** <br>
+Een layout aanbrengen op een website wordt vaak gedaan met *grid*. Dit is vrij nieuwe, maar goede manier. Uit de test is dan ook te zien dat bij eerdere versies van browsers *grid* niet ondersteund werd. Maar dat het ondertussen overal wordt ondersteund.
+
+<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/68451b5e-ae91-4e84-855f-ccd17d43895f">
+
+**display: flex;** <br>
+*CSS Nesting* is een manier om je CSS te structureren. Dit zorgt dus voor een beter overzicht, maar ook kun je specifieker elementen selecteren door deze te nesten binnen een element. Deze manier van structureren wordt nog niet erg goed ondersteund op verschillende mobiele browsers.
+
+<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/84a279c9-1c35-454c-bb56-9550daf3d988">
+
+
+
 # Integreren
