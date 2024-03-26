@@ -36,10 +36,8 @@ Een layout aanbrengen op een website wordt vaak gedaan met *grid*. Dit is vrij n
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/68451b5e-ae91-4e84-855f-ccd17d43895f">
 
 **display: flex;** <br>
-Naast *grid* heb je nog *flex*. Dit is ook een goede manier om een layout aan te brengen op je website. Het is interessant om te zien dat *flex* altijd al ondersteund is. Bij oudere versies was hiervoor wel een 'prefix' nodig zoals -webkit of -mos.
+Naast *grid* heb je nog *flex*. Dit is ook een goede manier om een layout aan te brengen op je website. Het is interessant om te zien dat *flex* eigenlijk altijd al ondersteund is. Bij oudere versies was hiervoor wel een 'prefix' nodig zoals -webkit of -mos.
 
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/84a279c9-1c35-454c-bb56-9550daf3d988">
-
-
 
 # Integreren
