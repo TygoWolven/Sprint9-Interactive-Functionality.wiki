@@ -5,8 +5,9 @@
 ### Browser Test 
 Voor deze test ga ik kijken of mijn website correct functioneert op meerdere browsers. Hierbij open ik mijn website en doorloop ik alle pagina's op zoek naar malfuncties. Hier onder is te zien of de browsers geslaagd zijn voor de test.
 - Chrome [✅]
-- Firefox [❌] (Nog niet getest)
-- Opera [❌] (Nog niet getest)
+- Firefox [✅]
+- Edge [✅]
+- Opera [✅]
 
 ### Can I Use? test
 In deze test gaan we een aantal HTML en CSS attributen testen. Dit doen wij in verschillende soorten en versies van browsers. Wij gebruiken hiervoor ook de website [Can I Use](https://caniuse.com/). Op deze website voer je je attribuut in, en dan krijg je automatisch de resultaten van de functionaliteit in elke browser.
