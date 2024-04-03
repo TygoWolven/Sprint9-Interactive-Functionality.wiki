@@ -5,7 +5,7 @@ Het leek mij een vet idee om mijn ontwerp even om te gooien. Om te gooien naar e
 
 # Interacties 
 
-https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/51dda305-2450-4303-be8c-99dd99127526
+https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/2f55c913-a33e-4c52-a627-f9023a09c450
 
 # Testen
 ### Browser Test 
