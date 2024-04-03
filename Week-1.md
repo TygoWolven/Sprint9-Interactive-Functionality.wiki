@@ -41,7 +41,7 @@ is geworden dus ga ik even laten zien hoe ik die heb gemaakt. Dit is het resulta
 
 <img width="700" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/db72f529-0ba0-484f-9b8c-2681d331d8b1">
 
-Als je kijkt naar de homepagina zie je op de achtergrond allemaal lijnen, en de content is geplaats in een soort '3D gat'. Dit is wat mij de meeste moeite heeft gekost om te maken aan deze pagina. 
+Als je kijkt naar de homepagina zie je op de achtergrond allemaal lijnen, en de content is geplaats in een soort '3D gat'. Dit is wat mij de meeste moeite heeft gekost om te maken aan deze pagina. Dit is gemaakt met allemaal CSS, hiervoor heb ik gebruik gemaakt van een aantal 'divs'. Voor de 3D heb ik gebruik gemaakt van 'box-shadows' die ik in een Custom Property heb gezet. Door de juiste kleuren mee te geven aan deze 'shadow' lijkt het net 3D. Daarnaast hebben we de achtergrond met de strepen, hiervoor geef ik simpelweg een 'lineair-gradient' mee als background. Deze background laat ik zichzelf dan vaker herhalen waardoor je meerdere strepen op het scherm krijgt.
 
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/294ee537-af7e-4300-a779-d99462701fc7">
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/72fa29f6-af32-4848-9383-f07c40e50e41">
