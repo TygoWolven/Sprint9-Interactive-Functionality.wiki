@@ -36,6 +36,10 @@ In dit Diagram is de structuur van mijn website te zien. Zo zie je elke pagina d
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/5f2f202c-7dfa-4662-8fe1-47448bc1b36d">
 
 # Bouwen
+Nu zijn we aangekomen bij het bouwen. Ik ben best wel blij hoe de homepagina <br>
+is geworden dus ga ik even laten zien hoe ik die heb gemaakt. Dit is het resultaat geworden.
+
+<img width="700" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/db72f529-0ba0-484f-9b8c-2681d331d8b1">
 
 # Testen
 
