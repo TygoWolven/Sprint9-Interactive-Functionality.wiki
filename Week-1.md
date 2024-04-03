@@ -41,6 +41,13 @@ is geworden dus ga ik even laten zien hoe ik die heb gemaakt. Dit is het resulta
 
 <img width="700" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/db72f529-0ba0-484f-9b8c-2681d331d8b1">
 
+Als je kijkt naar de homepagina zie je op de achtergrond allemaal lijnen, en de content is geplaats in een soort '3D gat'. Dit is wat mij de meeste moeite heeft gekost om te maken aan deze pagina. 
+
+<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/294ee537-af7e-4300-a779-d99462701fc7">
+<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/72fa29f6-af32-4848-9383-f07c40e50e41">
+<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/c3a567e5-bb90-489a-94a7-932dd0bcce9b">
+
+
 # Testen
 
 ### Lighthouse Test
