@@ -1,6 +1,8 @@
 # Analyseren
 # Ontwerpen
 
+<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/0e4da88e-e104-472b-a264-9dde7399133a">
+
 # Bouwen
 # Testen
 ### Browser Test 
