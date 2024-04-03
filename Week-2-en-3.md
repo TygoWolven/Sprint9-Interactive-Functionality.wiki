@@ -3,7 +3,10 @@ Het leek mij een vet idee om mijn ontwerp even om te gooien. Om te gooien naar e
 
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/0e4da88e-e104-472b-a264-9dde7399133a">
 
-# Bouwen
+# Interacties 
+
+<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/d782f26d-e633-4019-a3fd-6243d5376364">
+
 # Testen
 ### Browser Test 
 Voor deze test ga ik kijken of mijn website correct functioneert op meerdere browsers. Hierbij open ik mijn website en doorloop ik alle pagina's op zoek naar malfuncties. Hier onder is te zien of de browsers geslaagd zijn voor de test.
