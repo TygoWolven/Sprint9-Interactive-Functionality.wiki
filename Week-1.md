@@ -41,6 +41,8 @@ In dit Diagram is de structuur van mijn website te zien. Zo zie je elke pagina d
 
 ### Lighthouse Test
 
+<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/d3256ae2-0379-428c-bd55-e7b0f90d0401">
+
 # Integreren
 
 ### Live Cyclic
