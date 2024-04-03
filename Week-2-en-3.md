@@ -8,6 +8,8 @@ Het leek mij een vet idee om mijn ontwerp even om te gooien. Om te gooien naar e
 
 https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/2f55c913-a33e-4c52-a627-f9023a09c450
 
+De volgende interactie gaat om de categorieën binnen het formulier om een initiatief aan te melden. Al deze categorieën zijn 'checkboxes' met dezelfde styling. Bij een ':hover' krijgen ze de CSS-property 'scale: 1.05;' waardoor deze iets vergroten. Verder als je op de 'checkbox' klikt verandert deze naar een rode kleur van de Custom Property, zo is te zien dat je hem geselecteerd hebt.
+
 **DISCLAIMER:** _Wat je nu ziet op de video's is nog niet het eindresultaat van de pagina._
 
 https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/f06e9347-54ad-4875-96a6-90d56be18bca
