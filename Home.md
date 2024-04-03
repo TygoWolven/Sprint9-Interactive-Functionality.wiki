@@ -16,7 +16,6 @@ De design challenge voor dit project is [hier](https://github.com/fdnd-agency/de
      - [Code-Review](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-1#code-review)
 
 - [**Week 2 en 3**](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-2-en-3)
-     - [Analyseren](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-2#analyseren)
      - [Ontwerpen](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-2#ontwerpen)
      - [Bouwen](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-2#bouwen)
      - [Testen](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-2#testen)
