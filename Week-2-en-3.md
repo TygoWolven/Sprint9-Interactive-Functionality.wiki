@@ -8,6 +8,10 @@ Het leek mij een vet idee om mijn ontwerp even om te gooien. Om te gooien naar e
 
 https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/2f55c913-a33e-4c52-a627-f9023a09c450
 
+**DISCLAIMER:** _Wat je nu ziet op de video's is nog niet het eindresultaat van de pagina._
+
+https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/f06e9347-54ad-4875-96a6-90d56be18bca
+
 # Testen
 ### Browser Test 
 Voor deze test ga ik kijken of mijn website correct functioneert op meerdere browsers. Hierbij open ik mijn website en doorloop ik alle pagina's op zoek naar malfuncties. Hier onder is te zien of de browsers geslaagd zijn voor de test.
