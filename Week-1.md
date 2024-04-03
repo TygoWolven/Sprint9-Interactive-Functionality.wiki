@@ -40,8 +40,14 @@ In dit Diagram is de structuur van mijn website te zien. Zo zie je elke pagina d
 # Testen
 
 ### Lighthouse Test
+Ik ga voor deze leertaak even een 'Lighthouse' Test uitvoeren. Hier krijg je een globaal beeld over hoe je website functioneert. Dit zijn de resultaten uit de test:
 
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/d3256ae2-0379-428c-bd55-e7b0f90d0401">
+
+Het is te zien dat de website op het onderdeel 'Accessibility' het slechtse heeft gescoord met 88%. Dit is dus wel interessant om te bekijken. 
+
+<img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/5599e9d2-5240-47e9-a0c0-b6329a3166bf">
+ 
 
 # Integreren
 
