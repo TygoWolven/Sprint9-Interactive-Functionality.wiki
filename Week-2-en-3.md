@@ -45,3 +45,4 @@ Naast *grid* heb je nog *flex*. Dit is ook een goede manier om een layout aan te
 <img width="500" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/84a279c9-1c35-454c-bb56-9550daf3d988">
 
 # Integreren
+Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. Hierop maak ik gratis een server aan waar mijn website op kan runnen. De [link]() van de website is te vinden op de [overzichtspagina](https://github.com/TygoWolven/Sprint9-Interactive-Funcionality) van deze repository.
