@@ -7,7 +7,7 @@ De design challenge voor dit project is [hier](https://github.com/fdnd-agency/de
 
 # Inhoudsopgave
 
-- [Principes en Conventies](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Principes-en-Conventies)
+- [**Principes en Conventies**](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Principes-en-Conventies)
 
 - [**Week 1**](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-1)
      - [Analyseren](https://github.com/TygoWolven/Sprint9-Interactive-Functionality/wiki/Week-1#analyseren)
