@@ -8,7 +8,7 @@ Het leek mij een vet idee om mijn ontwerp even om te gooien. Om te gooien naar e
 
 https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/2f55c913-a33e-4c52-a627-f9023a09c450
 
-De volgende interactie gaat om de categorieën binnen het formulier om een initiatief aan te melden. Al deze categorieën zijn 'checkboxes' met dezelfde styling. Bij een ':hover' krijgen ze de CSS-property 'scale: 1.05;' waardoor deze iets vergroten. Verder als je op de 'checkbox' klikt verandert deze naar een rode kleur van de Custom Property, zo is te zien dat je hem geselecteerd hebt.
+De volgende interactie gaat om het formulier om een initiatief aan te melden. In het begin van de video zie je alle categorieën, dit zijn 'checkboxes' met dezelfde styling. Bij een ':hover' krijgen deze categorieën de CSS-property 'scale: 1.05;' waardoor deze iets vergroten. Verder als je op de 'checkbox' klikt verandert deze naar een rode kleur van de Custom Property, zo is te zien dat je hem geselecteerd hebt. Na je selectie gemaakt te hebben wil je het formulier insturen, maar hey! Het formulier is nog niet compleet. Deze moet je eerst helemaal invullen voordat je hem mag insturen. In de volgende video is te zien hoe deze interactie in werking gaat.
 
 **DISCLAIMER:** _Wat je nu ziet op de video's is nog niet het eindresultaat van de pagina._
 
