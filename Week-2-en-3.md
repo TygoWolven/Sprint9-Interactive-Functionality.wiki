@@ -62,4 +62,4 @@ Om deze website voor iedereen zichtbaar te krijgen maak ik gebruik van Cyclic. H
 # Sprint Review
 
 ### Feedback van de Opdrachtgever
-De pagina ziet er over het algemeen een stuk beter uit als het vorige ontwerp, veel levendiger. Op de homepagina kom je langs de initiatieven, maar de inleiding hiervoor met de keuze voor 'Vraag' of 'Aanbod' staat vrij klein weergegeven. Mogelijk kan dit wat meer de aandacht trekken dan dat het nu doet. Als laatste kun je altijd nog meer spelen met kleuren in bijvoorbeeld de menubalk etc. voor wat meer contrast in de pagina.
+De pagina ziet er over het algemeen een stuk beter uit als het vorige ontwerp, veel levendiger. Op de homepagina kom je langs de initiatieven, maar de inleiding hiervoor met de keuze 'Vraag' of 'Aanbod' staat vrij klein weergegeven. Mogelijk kan dit wat meer de aandacht trekken dan dat het nu doet. Als laatste kun je altijd nog meer spelen met kleuren in bijvoorbeeld de menubalk etc. voor wat meer contrast in de pagina. Iedergeval een grote verbetering op de vorige keer!
