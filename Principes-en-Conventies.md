@@ -9,6 +9,11 @@ Tijdens het werken aan het project, blijf continue je kleinste aanpassingen test
 om te kijken of alles nog werkt naar behoren. Mocht je lange tijd niet hebben getest <br>
 is er kans dat er een probleem optreed waarvan je niet weet hoe dat is gebeurd.
 
+### Code Comments
+Plaats overal binnen je code comments om een korte beschrijving te geven over welk <br>
+deel van de code het gaat. Dit maakt het makkelijker voor andere frontenders om de <br>
+code te lezen.
+
 ## Conventies
 
 ### Code Inspringen
