@@ -4,6 +4,11 @@
 Zorg dat de pagina altijd functioneel blijft, bouw eerst een stabiele basis <br>
 en werk vanuit daar verder naar mooie styling en vette interacties.
 
+### Continue Testen
+Tijdens het werken aan het project, blijf continue je kleinste aanpassingen testen <br>
+om te kijken of alles nog werkt naar behoren. Mocht je lange tijd niet hebben getest <br>
+is er kans dat er een probleem optreed waarvan je niet weet hoe dat is gebeurd.
+
 ## Conventies
 
 ### Code Inspringen
