@@ -7,10 +7,10 @@ en werk vanuit daar verder naar mooie styling en vette interacties.
 ## Conventies
 
 ### Code Inspringen
-*DO*
+**DO** <br>
 Code laten inspringen met 2 spaties.
 
-*DON'T*
+**DON'T** <br>
 Code laten inspringen met 1 spatie of met tabs.
 
 ### Layouts
