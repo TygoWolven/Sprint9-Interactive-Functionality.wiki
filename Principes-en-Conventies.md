@@ -3,7 +3,8 @@
 ## Conventies
 
 ### Layouts
-Over de gehele pagina dient er gebruik gemaakt te worden van schuine vlakken als layout.
+Over de gehele pagina dient er gebruik gemaakt te worden van schuine vlakken als layout.<br>
+De primaire functie van deze vlakken hoort te zijn om een nieuwe sectie van de pagina aan te duiden.
 
 <img width="600" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/e2a14041-097e-45ba-9e9b-e491f4497ed5">
 
