@@ -8,9 +8,11 @@ Over de gehele pagina dient er gebruik gemaakt te worden van schuine vlakken als
 <img width="600" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/e2a14041-097e-45ba-9e9b-e491f4497ed5">
 
 ### Titels
+Alle grote titels moeten een gradient-animatie bevatten met de huisstijl kleuren.
 
-<img height="100" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/c382df35-182d-4302-9fd0-44aaf82b8494">
-<img height="100" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/8a9445ca-4382-42e3-b635-1a4cb954e066">
+<img height="75" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/8a9445ca-4382-42e3-b635-1a4cb954e066"><br>
+<img height="75" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/c382df35-182d-4302-9fd0-44aaf82b8494">
+
 
 ### Buttons
 Alle buttons die roepen om een actie moeten dezelfde styling hebben.<br>
