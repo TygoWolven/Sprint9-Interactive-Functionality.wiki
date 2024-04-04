@@ -6,6 +6,13 @@ en werk vanuit daar verder naar mooie styling en vette interacties.
 
 ## Conventies
 
+### Code Inspringen
+*DO*
+Code laten inspringen met 2 spaties.
+
+*DON'T*
+Code laten inspringen met 1 spatie of met tabs.
+
 ### Layouts
 Over de gehele pagina dient er gebruik gemaakt te worden van schuine vlakken als layout. <br>
 De primaire functie van deze vlakken hoort te zijn om een nieuwe sectie van de pagina aan te duiden.
