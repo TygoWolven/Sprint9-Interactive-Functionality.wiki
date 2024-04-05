@@ -16,6 +16,14 @@ De volgende interactie gaat om het formulier om een initiatief aan te melden. In
 
 https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/f06e9347-54ad-4875-96a6-90d56be18bca
 
+De laatste interactie heeft te maken met de FAQ-pagina. Deze spreekt voor zich. Ik heb hier de 'detail' tag gebruikt in de HTML, ik denk dat het voor deze interactie een hele semantische functie is om te gebruiken. Verder heb ik met wat simpele CSS te FAQ aangekleed.
+
+**DISCLAIMER:** _Wat je nu ziet op de video's is nog niet het eindresultaat van de pagina._
+
+https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/45987efd-70a6-48e2-ac8c-0f009cc0ed87
+
+
+
 # Testen
 ### Browser Test 
 Voor deze test ga ik kijken of mijn website correct functioneert op meerdere browsers. Hierbij open ik mijn website en doorloop ik alle pagina's op zoek naar malfuncties. Hier onder is te zien of de browsers geslaagd zijn voor de test.
