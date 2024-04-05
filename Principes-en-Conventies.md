@@ -45,3 +45,11 @@ De styling bevat een "::before pseudo-class" die met een transition verschuift.
 
 *Hover* <br>
 <img width="200" src="https://github.com/TygoWolven/Sprint9-Interactive-Functionality/assets/144010858/83a45abe-c8ac-474b-84c4-89c28e2d3206">
+
+### CSS Nesting
+Maak gebruik van CSS Nesting om structuur aan te brengen aan de CSS. Dit zorgt voor een beter overzicht.
+
+_(Side Note: Vanaf volgende sprint wil ik dit gaan minderen vanwege de browser compatibility.)_
+
+### Custom Properties
+Maak gebruik voor properties zoals kleur, transitions, borders etc. Door dit te doen is het heel makkelijk om in 1 keer op 1 plek bijvoorbeeld alle kleuren aan te passen.
