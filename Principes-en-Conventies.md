@@ -52,4 +52,4 @@ Maak gebruik van CSS Nesting om structuur aan te brengen aan de CSS. Dit zorgt v
 _(Side Note: Vanaf volgende sprint wil ik dit gaan minderen vanwege de browser compatibility.)_
 
 ### Custom Properties
-Maak gebruik voor properties zoals kleur, transitions, borders etc. Door dit te doen is het heel makkelijk om in 1 keer op 1 plek bijvoorbeeld alle kleuren aan te passen.
+Maak gebruik van Custom Properties voor properties zoals kleur, transitions, borders en dergelijke. Door dit te doen is het heel makkelijk om in 1 keer op 1 plek bijvoorbeeld alle kleuren aan te passen.
