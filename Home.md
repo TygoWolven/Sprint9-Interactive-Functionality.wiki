@@ -27,12 +27,12 @@ De design challenge voor dit project is [hier](https://github.com/fdnd-agency/de
 
 Deze opdracht is done als:
 
-- [ ] Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express, EJS en een REST API en HTML, CSS en misschien client-side JS
-- [ ] Jouw gebruikers kunnen iets achterlaten of toevoegen op jouw website (user generated content)
+- [X] Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express, EJS en een REST API en HTML, CSS en misschien client-side JS
+- [X] (Sprint 8) Jouw gebruikers kunnen iets achterlaten of toevoegen op jouw website (user generated content)
 - [X] Je website is online gepubliceerd
 - [X] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
 - [X] Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki
-- [ ] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast 
+- [X] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast 
 
 <br><br>
 *Copyright © 2024. Tygo Wolven. All Rights Reserved.*
